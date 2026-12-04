@@ -10,7 +10,6 @@ Gosto de entender como os dados são coletados, organizados e transformados em i
 - **Bancos de dados:** consultas SQL, modelagem de tabelas e relacionamentos
 - **Inteligência Artificial e aprendizado de máquina:** como os dados são preparados para treinar modelos
 - **Automação de processos:** transformar tarefas repetitivas em fluxos mais simples
-- **Energia e sustentabilidade:** usar dados para entender consumo e propor soluções
 
 ## Linguagens
 
